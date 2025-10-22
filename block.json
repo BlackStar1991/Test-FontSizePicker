@@ -1,0 +1,22 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "create-block/test-font-size",
+	"title": "Example Static",
+	"category": "text",
+	"icon": "smiley",
+	"description": "Example block scaffolded with Create Block tool.",
+	"supports": {
+		"html": false,
+		"spacing": { "margin": true }
+	},
+	"textdomain": "test-font-size",
+	"editorScript": "file:./build/index.js",
+	"style": "file:./build/style-index.css",
+	"editorStyle": "file:./build/index.css",
+	"attributes": {
+		"titleFontSize": { "type": "string", "default": "" },
+		"titleFontUnit": { "type": "string", "default": "px" },
+		"otherSiteTitle": { "type": "string", "selector": "p", "default": "" }
+	}
+}
